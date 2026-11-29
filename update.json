@@ -1,0 +1,9 @@
+{
+  "versionCode": 40200,
+  "versionName": "4.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.2.0.apk",
+  "sha256": "a465804b4242b448964f619ac46bea70d0a22f3ed75b0fbbba4bfc1ff6c634a0",
+  "sizeBytes": 3651824,
+  "minSdk": 24,
+  "notes": "Accesso più sicuro: basta username e password, l'indirizzo del server non si inserisce più e resta cifrato sul dispositivo. Il player è sempre quello interno."
+}
