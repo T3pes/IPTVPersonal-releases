@@ -1,9 +1,9 @@
 {
-  "versionCode": 40200,
-  "versionName": "4.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.2.0.apk",
-  "sha256": "a465804b4242b448964f619ac46bea70d0a22f3ed75b0fbbba4bfc1ff6c634a0",
-  "sizeBytes": 3651824,
+  "versionCode": 40300,
+  "versionName": "4.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.0.apk",
+  "sha256": "e34833f7d932f2c00e643378d4b33e51af673df8f976a24b8b68271b9160b63f",
+  "sizeBytes": 3684820,
   "minSdk": 24,
-  "notes": "Accesso più sicuro: basta username e password, l'indirizzo del server non si inserisce più e resta cifrato sul dispositivo. Il player è sempre quello interno."
+  "notes": "Novità: scarica film ed episodi e guardali anche senza connessione (Libreria → Scaricati). Puoi anche salvarli nella cartella Download."
 }
