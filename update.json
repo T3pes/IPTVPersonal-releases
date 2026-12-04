@@ -1,9 +1,9 @@
 {
-  "versionCode": 40300,
-  "versionName": "4.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.0.apk",
-  "sha256": "e34833f7d932f2c00e643378d4b33e51af673df8f976a24b8b68271b9160b63f",
-  "sizeBytes": 3684820,
+  "versionCode": 40301,
+  "versionName": "4.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.1.apk",
+  "sha256": "937f8dcee9c662145c67430fefaa6cd3211034c5e30d747373e1fa797efacb17",
+  "sizeBytes": 3687896,
   "minSdk": 24,
-  "notes": "Novità: scarica film ed episodi e guardali anche senza connessione (Libreria → Scaricati). Puoi anche salvarli nella cartella Download."
+  "notes": "Copertine visibili anche su TV e box con Android 7; titoli sotto le locandine non più tagliati."
 }
