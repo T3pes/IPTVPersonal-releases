@@ -1,9 +1,9 @@
 {
-  "versionCode": 40301,
-  "versionName": "4.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.1.apk",
-  "sha256": "937f8dcee9c662145c67430fefaa6cd3211034c5e30d747373e1fa797efacb17",
-  "sizeBytes": 3687896,
+  "versionCode": 40302,
+  "versionName": "4.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.2.apk",
+  "sha256": "87ba198c620bea6bb1a0d3222bb87b7582d268d280a4e60150ac8a2ae296c91b",
+  "sizeBytes": 3704280,
   "minSdk": 24,
-  "notes": "Copertine visibili anche su TV e box con Android 7; titoli sotto le locandine non più tagliati."
+  "notes": "Locandine dei film più affidabili e leggere sulle TV, segnaposto con il titolo quando l'immagine manca, navigazione con il telecomando più fluida."
 }
