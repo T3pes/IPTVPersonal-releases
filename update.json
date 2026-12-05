@@ -1,9 +1,9 @@
 {
-  "versionCode": 40302,
-  "versionName": "4.3.2",
-  "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.2.apk",
-  "sha256": "87ba198c620bea6bb1a0d3222bb87b7582d268d280a4e60150ac8a2ae296c91b",
-  "sizeBytes": 3704280,
-  "minSdk": 24,
-  "notes": "Locandine dei film più affidabili e leggere sulle TV, segnaposto con il titolo quando l'immagine manca, navigazione con il telecomando più fluida."
+    "versionCode":  40303,
+    "versionName":  "4.3.3",
+    "apkUrl":  "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.3.apk",
+    "sha256":  "caec5372e67485c4df305444cfb00a154511c7c835e95fdef4997e9cd2981b34",
+    "sizeBytes":  3704276,
+    "minSdk":  24,
+    "notes":  "Telecomando uguale in tutte le sezioni (Impostazioni comprese): si parte sempre da un elemento, tornando indietro si ritrova quello di prima, la barra laterale va sulla sezione attiva. Risolto il blocco cambiando categoria. Episodi: cambiando stagione si va sul primo episodio."
 }
