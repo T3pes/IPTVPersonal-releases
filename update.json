@@ -1,9 +1,9 @@
 {
-    "versionCode":  40303,
-    "versionName":  "4.3.3",
-    "apkUrl":  "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.3.apk",
-    "sha256":  "caec5372e67485c4df305444cfb00a154511c7c835e95fdef4997e9cd2981b34",
-    "sizeBytes":  3704276,
+    "versionCode":  40304,
+    "versionName":  "4.3.4",
+    "apkUrl":  "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.3.4.apk",
+    "sha256":  "4aa9c5e8ecf4bea031eda7678c398cd27e800ab73fc5cd03f624fa0386919ba4",
+    "sizeBytes":  3720664,
     "minSdk":  24,
-    "notes":  "Telecomando uguale in tutte le sezioni (Impostazioni comprese): si parte sempre da un elemento, tornando indietro si ritrova quello di prima, la barra laterale va sulla sezione attiva. Risolto il blocco cambiando categoria. Episodi: cambiando stagione si va sul primo episodio."
+    "notes":  "Ricerca sulla TV: dopo aver cercato il pannello si chiude, la tastiera sparisce e la selezione va sul primo risultato, con i risultati a tutta larghezza da scorrere. In alto resta la ricerca fatta: OK per modificarla, Indietro riporta al campo."
 }
