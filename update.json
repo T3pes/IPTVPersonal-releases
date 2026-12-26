@@ -1,9 +1,9 @@
 {
-    "versionCode":  40400,
-    "versionName":  "4.4.0",
-    "apkUrl":  "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.4.0.apk",
-    "sha256":  "ea8501721d0f754aae99ae6a3ea3a9d0b6776d7cf4ffb71e1249518e0d4b290c",
-    "sizeBytes":  3737512,
-    "minSdk":  24,
-    "notes":  "Live sulla TV: il riquadro grande mostra in video il canale selezionato. Timer di spegnimento per la TV: tasto Timer nel player e voce nelle Impostazioni, avviso nell\u0027ultimo minuto (un tasto qualsiasi lo rimanda di 30 min) e, se autorizzato nelle Impostazioni, spegnimento dello schermo alla scadenza."
+    "versionCode": 40500,
+    "versionName": "4.5.0",
+    "apkUrl": "https://raw.githubusercontent.com/T3pes/IPTVPersonal-releases/main/apk/IPTVPersonal-4.5.0.apk",
+    "sha256": "01c6a819c23899cae51e5e29d6f225335b44ad9f4953cf360f02b7011eca79d6",
+    "sizeBytes": 3819432,
+    "minSdk": 24,
+    "notes": "Nuova grafica. Sulla TV accedi dal telefono: inquadri il QR, scrivi username e password sul telefono e la TV entra da sola. «Chi guarda?» con gli avatar dei profili, barra del cambio canale con numero, logo e programma in onda, schermate vuote e d'errore che dicono cosa fare, animazioni più fluide e testi più leggibili, anche sulle TV con Android 7."
 }
